@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - فندق الكلاب الفاخر في هونج كونج</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Accessibility Styles */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #4CAF50;
+            color: white;
+            padding: 8px;
+            z-index: 100;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        .high-contrast {
+            filter: contrast(1.2);
+        }
+
+        .large-text {
+            font-size: 1.2em;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4CAF50);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        /* Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover,
+        nav ul li a:focus {
+            background-color: #ffd700;
+            color: #2c3e50;
+            outline: none;
+        }
+
+        /* Mobile Menu Button */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            min-height: calc(100vh - 200px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover,
+        .btn:focus {
+            background-color: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            outline: none;
+        }
+
+        .btn-secondary {
+            background-color: #ffd700;
+            color: #2c3e50;
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus {
+            background-color: #ffed4a;
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        /* Facilities Grid */
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .facility-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .facility-item i {
+            font-size: 2.5rem;
+            color: #4CAF50;
+            margin-bottom: 15px;
+        }
+
+        /* Package Cards */
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .package-card:hover {
+            border-color: #4CAF50;
+            transform: scale(1.05);
+        }
+
+        .package-card.premium {
+            background: linear-gradient(135deg, #2c3e50, #4CAF50);
+            color: white;
+        }
+
+        .package-card.premium .btn {
+            background: white;
+            color: #2c3e50;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .package-features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .package-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 40px auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4CAF50;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+        }
+
+        /* Accessibility Controls */
+        .accessibility-panel {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .accessibility-btn {
+            background: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .accessibility-btn:hover {
+            background: #4CAF50;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section ul li a:hover {
+            color: #ffd700;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #2c3e50;
+                flex-direction: column;
+                padding: 20px;
+                text-align: center;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .accessibility-panel {
+                bottom: 10px;
+                left: 10px;
+                right: 10px;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">لوفينغ <span>هومز</span></a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="book.html">حجز</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page 1: Home -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>مرحباً بكم في لوفينغ هومز</h1>
+                    <p>أفخم فندق للكلاب في هونج كونج - رعاية فائقة لأصدقائك الأعزاء</p>
+                    <a href="packages.html" class="btn">استعرض الباقات</a>
+                    <a href="contact.html" class="btn btn-secondary">اتصل بنا</a>
+                </div>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="كلب سعيد في الفندق">
+                    <div class="card-content">
+                        <h3>رعاية 24/7</h3>
+                        <p>خدمات بيطرية متاحة على مدار الساعة لضمان صحة وسلامة كلبك</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="منطقة لعب">
+                    <div class="card-content">
+                        <h3>مرافق فاخرة</h3>
+                        <p>غرف مزودة بتدفئة/تبريد تحت الأرضية وتلفزيون للترفيه</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="نشاطات">
+                    <div class="card-content">
+                        <h3>أنشطة متنوعة</h3>
+                        <p>برامج ترفيهية ورياضية مصممة خصيصاً لكل كلب</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 2: About -->
+        <section id="about" class="page" style="display: none;">
+            <h1>عن لوفينغ هومز</h1>
+            <p>نحن فندق فاخر للكلاب يقع في قلب هونج كونج، نقدم أفضل خدمات الرعاية لأصدقائك الأعزاء</p>
+            
+            <div style="margin: 40px 0;">
+                <h2>رؤيتنا</h2>
+                <p>نطمح لأن نكون الخيار الأول لأصحاب الكلاب في هونج كونج، من خلال تقديم أعلى مستويات الرعاية والرفاهية</p>
+            </div>
+
+            <div style="margin: 40px 0;">
+                <h2>رسالتنا</h2>
+                <p>توفير بيئة آمنة ومريحة للكلاب مع الاهتمام بكل تفاصيل راحتها وسعادتها</p>
+            </div>
+
+            <div style="margin: 40px 0;">
+                <h2>قيمنا</h2>
+                <ul style="margin-right: 20px;">
+                    <li>الرعاية الفائقة</li>
+                    <li>الأمان والسلامة</li>
+                    <li>الاحترام والمحبة</li>
+                    <li>الابتكار في الخدمات</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Page 3: Facilities -->
+        <section id="facilities" class="page" style="display: none;">
+            <h1>مرافقنا الفاخرة</h1>
+            
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <i>🪒</i>
+                    <h3>صالة للحلاقة ومنتجع</h3>
+                    <p>خدمات تجميل واسترخاء متكاملة لكلبك</p>
+                </div>
+                <div class="facility-item">
+                    <i>❄️</i>
+                    <h3>غرف مكيفة</h3>
+                    <p>تدفئة/تبريد تحت الأرضية وتلفزيون</p>
+                </div>
+                <div class="facility-item">
+                    <i>🚐</i>
+                    <h3>خدمة التوصيل</h3>
+                    <p>من وإلى المكان على مدار الساعة</p>
+                </div>
+                <div class="facility-item">
+                    <i>🌳</i>
+                    <h3>مراعي خارجية آمنة</h3>
+                    <p>مساحات واسعة للعب والمرح</p>
+                </div>
+                <div class="facility-item">
+                    <i>🏥</i>
+                    <h3>خدمات بيطرية</h3>
+                    <p>متاحة على مدار 24 ساعة</p>
+                </div>
+                <div class="facility-item">
+                    <i>📹</i>
+                    <h3>مراقبة الحيوانات</h3>
+                    <p>كاميرات مراقبة على مدار الساعة</p>
+                </div>
+                <div class="facility-item">
+                    <i>🌲</i>
+                    <h3>التمشية في الغابات</h3>
+                    <p>جولات يومية في أحضان الطبيعة</p>
+                </div>
+                <div class="facility-item">
+                    <i>🏡</i>
+                    <h3>مساحة عشب خاصة</h3>
+                    <p>حديقة خاصة للكلاب</p>
+                </div>
+                <div class="facility-item">
+                    <i>🎮</i>
+                    <h3>حظيرة لعب داخلية</h3>
+                    <p>ألعاب ومرافق ترفيهية داخلية</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: Packages -->
+        <section id="packages" class="page" style="display: none;">
+            <h1>باقاتنا المميزة</h1>
+            
+            <div class="packages-container">
+                <!-- Premium Package -->
+                <div class="package-card premium">
+                    <h2>الباقة المميزة</h2>
+                    <div class="package-price">$99<span style="font-size: 1rem;">/يوم</span></div>
+                    <ul class="package-features">
+                        <li>✓ المشي 4 مرات يومياً</li>
+                        <li>✓ 4 أنشطة يومية</li>
+                        <li>✓ مساحة عشب خاصة</li>
+                        <li>✓ تحديثات وصور يومية</li>
+                        <li>✓ مكافآت حسب الاتفاق</li>
+                    </ul>
+                    <a href="book.html" class="btn">احجز الآن</a>
+                </div>
+
+                <!-- Classic Package -->
+                <div class="package-card">
+                    <h2>الباقة الكلاسيكية</h2>
+                    <div class="package-price">$69<span style="font-size: 1rem;">/يوم</span></div>
+                    <ul class="package-features">
+                        <li>✓ المشي 3 مرات يومياً</li>
+                        <li>✓ 3 أنشطة يومية</li>
+                        <li>✓ حظيرة لعب داخلية</li>
+                        <li>✓ منطقة للاسترخاء</li>
+                        <li>✓ جلسة حلاقة وتنظيف</li>
+                    </ul>
+                    <a href="book.html" class="btn">احجز الآن</a>
+                </div>
+
+                <!-- Daily Package -->
+                <div class="package-card">
+                    <h2>الباقة اليومية</h2>
+                    <div class="package-price">$49<span style="font-size: 1rem;">/يوم</span></div>
+                    <ul class="package-features">
+                        <li>✓ المشي مرتين يومياً</li>
+                        <li>✓ منطقة لعب خارجية</li>
+                        <li>✓ مسار الرشاقة</li>
+                        <li>✓ حفر حفرة في الرمل</li>
+                    </ul>
+                    <a href="book.html" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin: 40px 0;">
+                <h2>باقات مخصصة للإقامات الطويلة</h2>
+                <p>للاستفسار عن الباقات المخصصة حسب احتياجات كلبك، يرجى الاتصال بنا</p>
+                <a href="contact.html" class="btn btn-secondary" style="margin-top: 20px;">اتصل بنا للباقات المخصصة</a>
+            </div>
+        </section>
+
+        <!-- Page 5: Services -->
+        <section id="services" class="page" style="display: none;">
+            <h1>خدماتنا المتكاملة</h1>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="خدمة بيطرية">
+                    <div class="card-content">
+                        <h3>رعاية بيطرية 24/7</h3>
+                        <p>فريق بيطري متخصص على مدار الساعة</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="تمشية">
+                    <div class="card-content">
+                        <h3>خدمة التمشية</h3>
+                        <p>برامج تمشية متنوعة في أحضان الطبيعة</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="استحمام">
+                    <div class="card-content">
+                        <h3>خدمات التجميل</h3>
+                        <p>حلاقة واستحمام وتنظيف بأيدي خبراء</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="تدريب">
+                    <div class="card-content">
+                        <h3>التدريب السلوكي</h3>
+                        <p>برامج تدريبية متخصصة لكل كلب</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6: Gallery -->
+        <section id="gallery" class="page" style="display: none;">
+            <h1>معرض الصور</h1>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="كلاب تلعب">
+                    <div class="card-content">
+                        <p>كلاب تستمتع بوقتها في المرعى الخارجي</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="غرفة فاخرة">
+                    <div class="card-content">
+                        <p>غرفة فاخرة مع تدفئة تحت الأرضية</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="منتجع">
+                    <div class="card-content">
+                        <p>صالة الحلاقة والمنتجع</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="خدمات بيطرية">
+                    <div class="card-content">
+                        <p>العيادة البيطرية المجهزة</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="نشاطات">
+                    <div class="card-content">
+                        <p>أنشطة ترفيهية متنوعة</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="منطقة اللعب">
+                    <div class="card-content">
+                        <p>حظيرة اللعب الداخلية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 7: Contact -->
+        <section id="contact" class="page" style="display: none;">
+            <h1>اتصل بنا</h1>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 40px 0;">
+                <div>
+                    <h2>معلومات الاتصال</h2>
+                    <p><strong>العنوان:</strong> هونج كونج، منطقة الوسط</p>
+                    <p><strong>الهاتف:</strong> +852 1234 5678</p>
+                    <p><strong>البريد الإلكتروني:</strong> info@lovinghomes.hk</p>
+                    <p><strong>ساعات العمل:</strong> 24/7 على مدار الأسبوع</p>
+                    
+                    <h3 style="margin-top: 30px;">موقعنا</h3>
+                    <div style="background: #eee; height: 300px; border-radius: 10px; margin-top: 10px;">
+                        <!-- خريطة تفاعلية يمكن إضافتها هنا -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d184551.8083667862!2d114.14460945!3d22.3529912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403e2d3a8b9b9b9%3A0x9b9b9b9b9b9b9b9b!2sHong%20Kong!5e0!3m2!1sen!2shk!4v1620000000000!5m2!1sen!2shk" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2>أرسل لنا رسالة</h2>
+                    <form class="contact-form" style="margin: 0;">
+                        <div class="form-group">
+                            <label for="name">الاسم:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف:</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">الموضوع:</label>
+                            <select id="subject" name="subject">
+                                <option value="general">استفسار عام</option>
+                                <option value="booking">حجز</option>
+                                <option value="custom-package">باقة مخصصة</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">الرسالة:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">إرسال</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 8: Book -->
+        <section id="book" class="page" style="display: none;">
+            <h1>حجز إقامة</h1>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="pet-name">اسم الكلب:</label>
+                    <input type="text" id="pet-name" name="pet-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pet-breed">السلالة:</label>
+                    <input type="text" id="pet-breed" name="pet-breed" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pet-age">العمر:</label>
+                    <input type="number" id="pet-age" name="pet-age" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="owner-name">اسم المالك:</label>
+                    <input type="text" id="owner-name" name="owner-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="owner-email">البريد الإلكتروني:</label>
+                    <input type="email" id="owner-email" name="owner-email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="owner-phone">رقم الهاتف:</label>
+                    <input type="tel" id="owner-phone" name="owner-phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="check-in">تاريخ الوصول:</label>
+                    <input type="date" id="check-in" name="check-in" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="check-out">تاريخ المغادرة:</label>
+                    <input type="date" id="check-out" name="check-out" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="package">الباقة:</label>
+                    <select id="package" name="package" required>
+                        <option value="">اختر الباقة</option>
+                        <option value="premium">المميزة</option>
+                        <option value="classic">الكلاسيكية</option>
+                        <option value="daily">اليومية</option>
+                        <option value="custom">مخصصة</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="special-requests">طلبات خاصة:</label>
+                    <textarea id="special-requests" name="special-requests" rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="btn">تأكيد الحجز</button>
+            </form>
+        </section>
+
+        <!-- Page 9: FAQ -->
+        <section id="faq" class="page" style="display: none;">
+            <h1>الأسئلة الشائعة</h1>
+            
+            <div style="margin: 40px 0;">
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                    <h3>ما هي متطلبات تسجيل الكلب؟</h3>
+                    <p>يجب أن تكون جميع الكلاب مسجلة ولديها بطاقة تطعيم سارية المفعول.</p>
+                </div>
+                
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                    <h3>هل يمكنني زيارة كلبي أثناء إقامته؟</h3>
+                    <p>نعم، يمكنك زيارة كلبك في أي وقت خلال ساعات العمل المحددة.</p>
+                </div>
+                
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                    <h3>ماذا أفعل إذا كان كلبي يحتاج أدوية؟</h3>
+                    <p>لدينا فريق بيطري متخصص يمكنه إعطاء الأدوية وفقاً للتعليمات.</p>
+                </div>
+                
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                    <h3>هل تقدمون خدمات للكلاب ذات الاحتياجات الخاصة؟</h3>
+                    <p>نعم، لدينا باقات مخصصة للكلاب ذات الاحتياجات الخاصة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 10: Testimonials -->
+        <section id="testimonials" class="page" style="display: none;">
+            <h1>آراء عملائنا</h1>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-content">
+                        <p style="font-style: italic;">"أفضل فندق للكلاب في هونج كونج! كلبي يستمتع دائماً بإقامته هنا."</p>
+                        <p style="margin-top: 15px; font-weight: bold;">- أحمد محمد</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <p style="font-style: italic;">"خدمة ممتازة وفريق عمل محترف. أنصح الجميع بتجربته."</p>
+                        <p style="margin-top: 15px; font-weight: bold;">- سارة عبدالله</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <p style="font-style: italic;">"المرافق نظيفة وآمنة. كلبي سعيد دائماً هنا."</p>
+                        <p style="margin-top: 15px; font-weight: bold;">- خالد العلي</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Accessibility Panel -->
+    <div class="accessibility-panel">
+        <button class="accessibility-btn" onclick="toggleContrast()">تباين عالي</button>
+        <button class="accessibility-btn" onclick="increaseFont()">تكبير الخط +</button>
+        <button class="accessibility-btn" onclick="decreaseFont()">تصغير الخط -</button>
+        <button class="accessibility-btn" onclick="resetAccessibility()">إعادة تعيين</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>لوفينغ هومز</h3>
+                <p>أفخم فندق للكلاب في هونج كونج، نقدم الرعاية الفائقة والرفاهية لأصدقائك الأعزاء.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>معلومات الاتصال</h3>
+                <ul>
+                    <li>هاتف: +852 1234 5678</li>
+                    <li>بريد: info@lovinghomes.hk</li>
+                    <li>العنوان: هونج كونج، المنطقة الوسطى</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>ساعات العمل</h3>
+                <ul>
+                    <li>طوال أيام الأسبوع</li>
+                    <li>24 ساعة</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2024 لوفينغ هومز - جميع الحقوق محفوظة. تصميم وتطوير: شركة تطوير المواقع الإلكترونية</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('show');
+        }
+
+        // Page Navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const pageId = this.getAttribute('href').replace('.html', '');
+                showPage(pageId);
+                
+                // Update URL
+                history.pushState(null, '', this.getAttribute('href'));
+                
+                // Close mobile menu if open
+                document.getElementById('nav-menu').classList.remove('show');
+            });
+        });
+
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageId);
+            if (selectedPage) {
+                selectedPage.style.display = 'block';
+            } else {
+                // Default to home if page not found
+                document.getElementById('home').style.display = 'block';
+            }
+        }
+
+        // Handle browser back/forward
+        window.addEventListener('popstate', function() {
+            const path = window.location.pathname;
+            const page = path.split('/').pop().replace('.html', '') || 'index';
+            showPage(page);
+        });
+
+        // Initialize based on URL
+        const initialPage = window.location.pathname.split('/').pop().replace('.html', '') || 'home';
+        showPage(initialPage);
+
+        // Accessibility Features
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+        }
+
+        function increaseFont() {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            document.body.style.fontSize = (currentSize + 2) + 'px';
+        }
+
+        function decreaseFont() {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            if (currentSize > 12) {
+                document.body.style.fontSize = (currentSize - 2) + 'px';
+            }
+        }
+
+        function resetAccessibility() {
+            document.body.classList.remove('high-contrast');
+            document.body.style.fontSize = '';
+        }
+
+        // Form validation
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple validation
+                let isValid = true;
+                const inputs = this.querySelectorAll('input[required], select[required], textarea[required]');
+                
+                inputs.forEach(input => {
+                    if (!input.value) {
+                        isValid = false;
+                        input.style.borderColor = 'red';
+                    } else {
+                        input.style.borderColor = '#ddd';
+                    }
+                });
+                
+                if (isValid) {
+                    alert('تم إرسال النموذج بنجاح');
+                    this.reset();
+                } else {
+                    alert('يرجى ملء جميع الحقول المطلوبة');
+                }
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

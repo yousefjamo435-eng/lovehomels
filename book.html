@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - حجز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">لوفينغ <span>هومز</span></a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="book.html">حجز</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="testimonials.html">آراء العملاء</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <h1 class="page-title">حجز إقامة</h1>
+
+        <form class="contact-form">
+            <h2 style="color: #4CAF50; margin-bottom: 20px;">معلومات الكلب</h2>
+
+            <div class="form-group">
+                <label for="pet-name">اسم الكلب:</label>
+                <input type="text" id="pet-name" name="pet-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pet-breed">السلالة:</label>
+                <input type="text" id="pet-breed" name="pet-breed" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pet-age">العمر:</label>
+                <input type="number" id="pet-age" name="pet-age" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pet-weight">الوزن (كجم):</label>
+                <input type="number" id="pet-weight" name="pet-weight" step="0.1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="medical-conditions">حالات طبية خاصة أو أدوية:</label>
+                <textarea id="medical-conditions" name="medical-conditions" rows="3"></textarea>
+            </div>
+
+            <h2 style="color: #4CAF50; margin: 30px 0 20px;">معلومات المالك</h2>
+
+            <div class="form-group">
+                <label for="owner-name">اسم المالك:</label>
+                <input type="text" id="owner-name" name="owner-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="owner-email">البريد الإلكتروني:</label>
+                <input type="email" id="owner-email" name="owner-email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="owner-phone">رقم الهاتف:</label>
+                <input type="tel" id="owner-phone" name="owner-phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="emergency-contact">رقم للطوارئ:</label>
+                <input type="tel" id="emergency-contact" name="emergency-contact" required>
+            </div>
+
+            <h2 style="color: #4CAF50; margin: 30px 0 20px;">تفاصيل الحجز</h2>
+
+            <div class="form-group">
+                <label for="check-in">تاريخ الوصول:</label>
+                <input type="date" id="check-in" name="check-in" required>
+            </div>
+
+            <div class="form-group">
+                <label for="check-out">تاريخ المغادرة:</label>
+                <input type="date" id="check-out" name="check-out" required>
+            </div>
+
+            <div class="form-group">
+                <label for="package">الباقة:</label>
+                <select id="package" name="package" required>
+                    <option value="">اختر الباقة</option>
+                    <option value="premium">المميزة - $99/يوم</option>
+                    <option value="classic">الكلاسيكية - $69/يوم</option>
+                    <option value="daily">اليومية - $49/يوم</option>
+                    <option value="custom">مخصصة (يرجى التوضيح)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="special-requests">طلبات خاصة أو ملاحظات:</label>
+                <textarea id="special-requests" name="special-requests" rows="4"></textarea>
+            </div>
+
+            <div style="background: #f5f5f5; padding: 20px; border-radius: 10px; margin: 20px 0;">
+                <h3 style="margin-bottom: 10px;">سياسة الإلغاء:</h3>
+                <p>✓ الإلغاء قبل 48 ساعة: استرداد كامل</p>
+                <p>✓ الإلغاء خلال 24-48 ساعة: 50% من المبلغ</p>
+                <p>✓ الإلغاء خلال 24 ساعة: غير مسترد</p>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%; font-size: 1.2rem;">تأكيد الحجز</button>
+        </form>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <p>للاستفسار عن الحجوزات الجماعية أو الباقات المخصصة</p>
+            <a href="contact.html" class="btn btn-secondary">اتصل بنا</a>
+        </div>
+    </main>
+
+    <!-- Accessibility Panel -->
+    <div class="accessibility-panel">
+        <button class="accessibility-btn" onclick="toggleContrast()">تباين عالي</button>
+        <button class="accessibility-btn" onclick="increaseFont()">تكبير الخط +</button>
+        <button class="accessibility-btn" onclick="decreaseFont()">تصغير الخط -</button>
+        <button class="accessibility-btn" onclick="resetAccessibility()">إعادة تعيين</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>لوفينغ هومز</h3>
+                <p>أفخم فندق للكلاب في هونج كونج، نقدم الرعاية الفائقة والرفاهية لأصدقائك الأعزاء.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>معلومات الاتصال</h3>
+                <ul>
+                    <li>هاتف: +852 1234 5678</li>
+                    <li>بريد: info@lovinghomes.hk</li>
+                    <li>العنوان: هونج كونج، المنطقة الوسطى</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>ساعات العمل</h3>
+                <ul>
+                    <li>طوال أيام الأسبوع</li>
+                    <li>24 ساعة</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2024 لوفينغ هومز - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

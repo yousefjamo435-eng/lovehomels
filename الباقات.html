@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - الباقات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">لوفينغ <span>هومز</span></a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="book.html">حجز</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="testimonials.html">آراء العملاء</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <h1 class="page-title">باقاتنا المميزة</h1>
+
+        <div class="packages-container">
+            <!-- Premium Package -->
+            <div class="package-card premium">
+                <h2>الباقة المميزة</h2>
+                <div class="package-price">$99<span style="font-size: 1rem;">/اليوم</span></div>
+                <ul class="package-features">
+                    <li>✓ المشي 4 مرات يومياً</li>
+                    <li>✓ 4 أنشطة يومية</li>
+                    <li>✓ مساحة عشب خاصة</li>
+                    <li>✓ تحديثات وصور يومية</li>
+                    <li>✓ مكافآت حسب الاتفاق</li>
+                    <li>✓ جلسة مساج أسبوعية</li>
+                    <li>✓ تقارير يومية مفصلة</li>
+                </ul>
+                <a href="book.html" class="btn">احجز الآن</a>
+            </div>
+
+            <!-- Classic Package -->
+            <div class="package-card">
+                <h2>الباقة الكلاسيكية</h2>
+                <div class="package-price">$69<span style="font-size: 1rem;">/اليوم</span></div>
+                <ul class="package-features">
+                    <li>✓ المشي 3 مرات يومياً</li>
+                    <li>✓ 3 أنشطة يومية</li>
+                    <li>✓ حظيرة لعب داخلية</li>
+                    <li>✓ منطقة للاسترخاء</li>
+                    <li>✓ جلسة حلاقة وتنظيف</li>
+                    <li>✓ صور أسبوعية</li>
+                </ul>
+                <a href="book.html" class="btn">احجز الآن</a>
+            </div>
+
+            <!-- Daily Package -->
+            <div class="package-card">
+                <h2>الباقة اليومية</h2>
+                <div class="package-price">$49<span style="font-size: 1rem;">/اليوم</span></div>
+                <ul class="package-features">
+                    <li>✓ المشي مرتين يومياً</li>
+                    <li>✓ منطقة لعب خارجية</li>
+                    <li>✓ مسار الرشاقة</li>
+                    <li>✓ حفر حفرة في الرمل</li>
+                    <li>✓ أنشطة ترفيهية</li>
+                </ul>
+                <a href="book.html" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div style="background: #f5f5f5; padding: 40px; border-radius: 15px; margin: 40px 0; text-align: center;">
+            <h2 style="margin-bottom: 20px;">باقات مخصصة للإقامات الطويلة</h2>
+            <p style="margin-bottom: 20px;">نقدم باقات خاصة للإقامات الطويلة (أكثر من 30 يوماً) مع خصومات خاصة</p>
+            <p style="margin-bottom: 30px;">للاستفسار عن الباقات المخصصة حسب احتياجات كلبك، يرجى الاتصال بنا</p>
+            <a href="contact.html" class="btn btn-secondary" style="margin-top: 20px;">اتصل بنا للباقات المخصصة</a>
+        </div>
+
+        <div style="margin: 40px 0;">
+            <h2 style="text-align: center; margin-bottom: 30px;">مقارنة الباقات</h2>
+            <table
+                style="width: 100%; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                <thead>
+                    <tr style="background: #2c3e50; color: white;">
+                        <th style="padding: 15px;">الخدمة</th>
+                        <th style="padding: 15px;">المميزة</th>
+                        <th style="padding: 15px;">الكلاسيكية</th>
+                        <th style="padding: 15px;">اليومية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #eee;">
+                        <td style="padding: 15px;">عدد مرات المشي</td>
+                        <td style="padding: 15px;">4 مرات</td>
+                        <td style="padding: 15px;">3 مرات</td>
+                        <td style="padding: 15px;">مرتين</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #eee;">
+                        <td style="padding: 15px;">الأنشطة اليومية</td>
+                        <td style="padding: 15px;">4 أنشطة</td>
+                        <td style="padding: 15px;">3 أنشطة</td>
+                        <td style="padding: 15px;">نشاطين</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px;">التحديثات اليومية</td>
+                        <td style="padding: 15px;">✓</td>
+                        <td style="padding: 15px;">✓</td>
+                        <td style="padding: 15px;">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Accessibility Panel -->
+    <div class="accessibility-panel">
+        <button class="accessibility-btn" onclick="toggleContrast()">تباين عالي</button>
+        <button class="accessibility-btn" onclick="increaseFont()">تكبير الخط +</button>
+        <button class="accessibility-btn" onclick="decreaseFont()">تصغير الخط -</button>
+        <button class="accessibility-btn" onclick="resetAccessibility()">إعادة تعيين</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>لوفينغ هومز</h3>
+                <p>أفخم فندق للكلاب في هونج كونج، نقدم الرعاية الفائقة والرفاهية لأصدقائك الأعزاء.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>معلومات الاتصال</h3>
+                <ul>
+                    <li>هاتف: +852 1234 5678</li>
+                    <li>بريد: info@lovinghomes.hk</li>
+                    <li>العنوان: هونج كونج، المنطقة الوسطى</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>ساعات العمل</h3>
+                <ul>
+                    <li>طوال أيام الأسبوع</li>
+                    <li>24 ساعة</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2024 لوفينغ هومز - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
